@@ -17,24 +17,6 @@
   🌧️ ・ 🌧️ ・ 🌧️ ・ 🌧️ ・ 🌧️ ・ 🌧️ ・ 🌧️
 </div>
 
----
-
-### 🦈 关于我 / About Me
-
-> *“当雨落下时，鲨鱼并不躲避，而是潜得更深，游得更快。”*
-
-
-###  我的“潜水装备” / Tech Stack
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</div>
-
----
 
 ###  今日寄语
 
