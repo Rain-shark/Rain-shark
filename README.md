@@ -1,5 +1,4 @@
-<h1>小小鲨鱼</h1>
-<p>你好，我是 Luo Ping。</p>
+<h1>你好，我是 Luo Ping。</h1>
 <p><a href="https://github.com/Rain-shark?tab=repositories">所有仓库</a>　·　<a href="https://github.com/Rain-shark/deep-Learning">deep-Learning</a>　·　<a href="https://github.com/Rain-shark/Rain-shark">主页源码</a></p>
 <p><img width="100%" src="./farm.svg" alt="雪山湖畔的小鲨鱼农场"></p>
 <h2>过去一年</h2>
